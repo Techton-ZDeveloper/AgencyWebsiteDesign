@@ -1,3 +1,4 @@
+
 *{
     padding: 0;
     margin: 0;
@@ -5,7 +6,7 @@
 }
 
 body{
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Poppins', sans-serif;
 }
 
 /* NAVIGATION STYLES STARTS HERE */
@@ -78,13 +79,19 @@ body{
     flex-direction: column;
 }
 
+
+.btn-registration{
+    text-align: center;
+}
+
 .hero-section-body{
     padding-block: 6rem;
     padding-inline: 7rem;
 }
 
 .hero-heading{
-    font-size: 2rem;
+    font-size: 1.6rem;
+    text-align: center;
     color: #5d5d5d;
 }
 .navbar label{
@@ -102,8 +109,9 @@ body{
 
 .hero-text{
     color: #868585;
-    padding-block: 1.3rem;
-    font-size: 1rem;
+    padding-block: 1.4rem;
+    font-size: 1.15rem;
+    text-align: center;
 }
 
 .register-btn{
@@ -127,6 +135,7 @@ body{
     padding-bottom: 3rem;
 }
 
+/* SECTION ONE STARTS HERE */
 .main-section-01{
     background-color: #ffffff;
 }
@@ -138,22 +147,27 @@ body{
 
 .section-01-text p{
     color: #868585;
-    font-size: 0.9rem;
+    font-size: 1.15rem;
 }
 
 .section-clients{
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    padding-block: 1.5rem;
+    margin-block: 35px;
+    /* border: 1px solid #8f8f8f; */
 }
-.clients{
-    padding: 1rem;
-    margin-inline: 0.7rem;
-    align-items: center;
+
+.client-logo-img1{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding-block: 10px;
+}
+.client-logo-img2{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
 }
 .small-img{
-    width: 30px;
+    width: 35px;
 }
 
 .section-one-02{
@@ -164,7 +178,7 @@ body{
 }
 .section-one-02 p{
     color: #868585;
-    font-size: 0.8rem;
+    font-size: 1.15rem;
     padding-block: 15px;
 }
 
@@ -186,7 +200,7 @@ body{
     color: #383737;
     font-size: 0.8rem;
     border-radius: 10px;
-    box-shadow: 1px 2px 1px rgb(246, 245, 245);
+    box-shadow: 1px 3px 3px 3px rgb(246, 245, 245);
     justify-content: center;
     flex-direction: column;
     align-items: center;
@@ -194,6 +208,7 @@ body{
 
 .cards-text{
     line-height: 1.4;
+    font-size: 1.15rem;
     color: #868585;
 }
 .cards-head{
@@ -213,8 +228,9 @@ body{
 .section-three p{
     color: #868585;
     line-height: 1.5;
-    font-size: 0.8rem;
+    font-size: 1rem;
     padding-block: 20px;
+    padding-inline: 20px;
 }
 .section-three img{
     padding-bottom: 35px;
@@ -250,6 +266,9 @@ body{
     text-align: center;
     padding-bottom: 15px;
 }
+.section-four p{
+    font-size: 1.1rem;
+}
 
 .members{
     display: flex;
@@ -277,7 +296,7 @@ body{
     color: #5d5d5d;
 }
 .section-four-sub p{
-    font-size: 12px;
+    font-size: 1.06rem;
     color: #868585;
 }
 .sub-info{
@@ -298,8 +317,9 @@ body{
 .section-five p{
     color: #868585;
     line-height: 1.5;
-    font-size: 0.8rem;
+    font-size: 1rem;
     padding-block: 20px;
+    padding-inline: 20px;
 }
 .section-five img{
     padding-bottom: 35px;
@@ -333,28 +353,33 @@ body{
 .section-six h4{
     color: #4CAF4F;
     padding-block: 16px;
+    padding-left: 10px;
 }
 .section-six p{
     color: #868585;
-    font-size: 12px;
+    font-size: 1rem;
+    padding-inline: 10px;
     line-height: 1.4;
 }
 .img-size{
-    width: 30px;
+    width: 27px;
 }
 .image-box{
     display: flex;
+    gap: 20px;
     flex-direction: row;
-    padding-top: 25px;
-    justify-content: space-between;
+    margin-block: 20px;
+    padding-left: 10px;
 }
-.image-box a{
+.section-six-sub a{
     text-decoration: none;
     color: #4CAF4F;
     cursor: pointer;
-    font-size: 13px;
+    font-size: 0.979rem;
+    margin-top: 10px;
+    padding-left: 10px;
 }
-.image-box a:hover{
+.section-six-sub:hover{
     color: #f0c001;
 }
 .section-six-img01{
@@ -373,7 +398,7 @@ body{
     text-align: center;
     line-height: 1.4;
     color: #868585;
-    font-size: 0.8rem;
+    font-size: 0.9823rem;
     width: 85%;
     margin: 0 auto;
 }
@@ -387,13 +412,14 @@ body{
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 70px;
+    gap: 100px;
     position: relative;
     padding-top: 20px;
 }
 
 .parent-container{
     position: relative;
+    /* margin-bottom: 30px; */
 }
 
 .child-container1{
@@ -411,22 +437,21 @@ body{
     height: auto;
     top: 63%;
     left: 5%;
-    padding-bottom: 20px;
     text-align: center;
     border-radius: 6px;
-    background-color: #e2e2e2;
+    background-color: #edecec;
     box-shadow: 5px 5px 15px rgb(229, 232, 229);
 }
 .child-container2 p{
-    font-size: 0.85rem;
-    color: #828181;
+    font-size: 0.876rem;
+    color: #757575;
     line-height: 1.4;
     padding-bottom: 8px;
 }
 .child-container2 a{
     text-decoration: none;
     color: #4CAF4F;
-    font-size: 13px;
+    font-size: 1rem;
     font-weight: 700;
 }
 
@@ -472,7 +497,7 @@ body{
 }
 .footer-container p{
     color: #8f8f8f;
-    font-size: 0.7rem;
+    font-size: 0.8rem;
     line-height: 2;
     padding-bottom: 20px;
 }
@@ -483,11 +508,16 @@ body{
 }
 .footer-card a{
     text-decoration: none;
-    font-size: 0.7rem;
+    font-size: 0.9rem;
     color: #8f8f8f;
 }
 .footer-card p{
     padding-top: 20px;
+    /* font-size: 1rem; */
+}
+
+.social-icons img{
+    width: 20px;
 }
 
 .footer-email{
@@ -543,12 +573,16 @@ body{
 
 @media(min-width: 768px){
 /* HERO SECTION HERE */
+
     .hero-section{
         flex-direction: row;
+        text-align: left;
     }
 
     .hero-heading{
-        font-size: 4.5rem;
+        font-size: 3.5rem;
+        text-align: left;
+        line-height: 1.2;
     }
 
     .hero-text{
@@ -556,8 +590,9 @@ body{
     }
 
     .hero-section-image{
+        text-align: right;
         padding-top: 8rem;
-        padding-left: 7rem;   
+        padding-left: 13rem;   
     }  
 
     /* SECTION ONE HERE */
@@ -574,7 +609,21 @@ body{
         width: 50px;
     }
     .clients{
-        margin-inline: 3.5rem;
+        margin-inline: 3rem;
+    }
+    .section-clients{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        padding-block: 70px;
+    }
+    .client-logo-img1{
+        display: flex;
+        /* border: 1px solid #8f8f8f; */
+    }
+    .client-logo-img2{
+        display: flex;
+        /* border: 1px solid #8f8f8f; */
     }
 
     .section-one-02 h2{
@@ -586,6 +635,7 @@ body{
         font-size: 1rem;
         padding-block: 15px;
     }
+
 
     /* SECTION TWO HERE */
     .main-section-02{
@@ -614,7 +664,9 @@ body{
     }
     .section-three p{
         font-size: 1rem;
+        padding-left: 0;
     }
+    
     .section-three h2{
         font-size: 1.7rem;
     }
@@ -698,6 +750,9 @@ body{
     .img-size{
         width: 30px;
     }
+    .sect-six-img{
+        width: 350px;
+    }
 
 /* SECTION SEVEN STYLING HERE */
     .main-sub{
@@ -708,21 +763,25 @@ body{
     }
     .sect-seven-div-01 p{
         font-size: 16px;
+        width: 70%;
     }
     .child-container2{
         top: 73%;
         padding-bottom: 35px;
+        background-color: #f5f5f5;
         box-shadow: 5px 5px 15px rgb(229, 232, 229);
     }
     .child-container2 p{
         padding-bottom: 20px;
-        font-size: 14px;
+        font-size: 13px;
         font-weight: 600;
     }
     .child-container2 a{
         font-size: 16px;
     }
 
+
+    /* FOOTER STYLING HERE */
     .footer-email{
         font-size: 0.8rem;
     }
@@ -744,6 +803,15 @@ body{
 
     .navbar{
         padding: 30px 120px;
+    }
+
+    
+    .btn-registration{
+        text-align: left;
+    }
+
+    .social-icons img{
+        width: 30px;
     }
 }
 
